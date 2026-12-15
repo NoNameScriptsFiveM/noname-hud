@@ -61,6 +61,8 @@ exports.noname_hud:SetStatus('stress', 40)      -- or TriggerEvent('noname_hud:s
 LocalPlayer.state:set('nnHideHud', true, false) -- also hides the HUD
 ```
 
+🚗 Pair it with our free vehicle HUD: [**NoName Car HUD**](https://github.com/NoNameScriptsFiveM/noname-vehiclehud) — speedometer, seatbelt, speed limiter and compass.
+
 ---
 
 <div align="center">
