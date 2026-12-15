@@ -35,7 +35,7 @@
 
 ## 📦 Installation
 
-1. Download this repository (**Code → Download ZIP**), extract it and **rename the folder to `noname_hud`** (the exports use this name).
+1. Download **`noname_hud.zip`** from the [latest release](https://github.com/NoNameScriptsFiveM/noname-hud/releases/latest) — the folder already has the right name. (Using **Code → Download ZIP** instead? Rename the folder to `noname_hud`.)
 2. Put it in your `resources` folder.
 3. Remove or stop any other HUD that shows the same stats.
 4. Add this line to your `server.cfg`, **after** your framework:
