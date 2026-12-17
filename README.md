@@ -76,6 +76,3 @@ LocalPlayer.state:set('nnHideHud', true, false) -- also hides the HUD
 Made by [**NoName Scripts**](https://nonamescripts.com)
 
 </div>
-
-
-<sub>rpscripts-verify-iGpJEtdW8kj8</sub>
