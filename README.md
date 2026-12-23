@@ -71,6 +71,8 @@ LocalPlayer.state:set('nnHideHud', true, false) -- also hides the HUD
 
 [**WeaponCraft**](https://nonamescripts.com/scripts/weaponcraft) · [**Gear**](https://nonamescripts.com/scripts/gear) · [**Posters**](https://nonamescripts.com/scripts/posters) · [**Phone**](https://nonamescripts.com/scripts/phone) · [**Multichar**](https://nonamescripts.com/scripts/multichar) · [**Clothing**](https://nonamescripts.com/scripts/clothing) · [**Pause Menu**](https://nonamescripts.com/scripts/pausemenu) · [**Rewind**](https://nonamescripts.com/scripts/rewind)
 
+Free too: [**NoName Car HUD**](https://github.com/NoNameScriptsFiveM/noname-vehiclehud) · [**NoName Loading Screen**](https://github.com/NoNameScriptsFiveM/noname-loadscreen) · [**NoName Dev Menu**](https://github.com/NoNameScriptsFiveM/noname-dev) · [**NoName Doorlock**](https://github.com/NoNameScriptsFiveM/noname-doorlock) · [**NoName Driving School**](https://github.com/NoNameScriptsFiveM/noname-drivingschool) · [**NoName Inventory**](https://github.com/NoNameScriptsFiveM/noname-inventory-theme)
+
 ⭐ If this helped your server, leave a star — it really helps!
 
 Made by [**NoName Scripts**](https://nonamescripts.com)
